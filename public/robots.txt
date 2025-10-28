@@ -1,0 +1,11 @@
+# robots.txt for Riddle Esports Historical Documentation
+# Allow all crawlers to access all content
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://riddleesports.no/sitemap.xml
+
+# Crawl-delay (optional, in seconds)
+# Crawl-delay: 1

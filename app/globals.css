@@ -1,8 +1,21 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #0a0a0a;
+  --foreground: #ededed;
+
+  /* Riddle Brand Colors */
+  --riddle-primary: #97ca45;
+  --riddle-primary-dark: #7aa835;
+  --riddle-primary-light: #b4d977;
+  --riddle-primary-pale: #2a3320;
+
+  /* Off-Black Theme Colors */
+  --riddle-bg: #0a0a0a;
+  --riddle-bg-alt: #141414;
+  --riddle-border: #2a2a2a;
+  --riddle-text: #ededed;
+  --riddle-text-muted: #a0a0a0;
 }
 
 @theme inline {
@@ -10,12 +23,35 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
+  /* Riddle Colors */
+  --color-riddle-primary: var(--riddle-primary);
+  --color-riddle-primary-dark: var(--riddle-primary-dark);
+  --color-riddle-primary-light: var(--riddle-primary-light);
+  --color-riddle-primary-pale: var(--riddle-primary-pale);
+  --color-riddle-bg: var(--riddle-bg);
+  --color-riddle-bg-alt: var(--riddle-bg-alt);
+  --color-riddle-border: var(--riddle-border);
+  --color-riddle-text: var(--riddle-text);
+  --color-riddle-text-muted: var(--riddle-text-muted);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
+
+    /* Same Off-Black Theme for Dark Mode */
+    --riddle-primary: #97ca45;
+    --riddle-primary-dark: #7aa835;
+    --riddle-primary-light: #b4d977;
+    --riddle-primary-pale: #2a3320;
+
+    --riddle-bg: #0a0a0a;
+    --riddle-bg-alt: #141414;
+    --riddle-border: #2a2a2a;
+    --riddle-text: #ededed;
+    --riddle-text-muted: #a0a0a0;
   }
 }
 
@@ -23,4 +59,116 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom shadows for depth */
+.shadow-riddle-sm {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.shadow-riddle-md {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5), 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.shadow-riddle-lg {
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6), 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+.shadow-riddle-xl {
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7), 0 8px 16px rgba(0, 0, 0, 0.5);
+}
+
+/* Green glow effects */
+.glow-green-sm {
+  box-shadow: 0 0 10px rgba(151, 202, 69, 0.3);
+}
+
+.glow-green-md {
+  box-shadow: 0 0 20px rgba(151, 202, 69, 0.4), 0 0 40px rgba(151, 202, 69, 0.2);
+}
+
+.glow-green-lg {
+  box-shadow: 0 0 30px rgba(151, 202, 69, 0.5), 0 0 60px rgba(151, 202, 69, 0.3);
+}
+
+/* Hover lift effect */
+.hover-lift {
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6), 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Card hover glow */
+.card-hover-glow {
+  transition: all 0.3s ease-in-out;
+}
+
+.card-hover-glow:hover {
+  border-color: var(--riddle-primary);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5), 0 0 20px rgba(151, 202, 69, 0.3);
+  transform: translateY(-2px);
+}
+
+/* Timeline dot glow */
+.timeline-dot {
+  box-shadow: 0 0 0 4px rgba(10, 10, 10, 1), 0 0 12px rgba(151, 202, 69, 0.6);
+}
+
+/* Gradient overlays */
+.gradient-overlay-top {
+  background: linear-gradient(to bottom, rgba(10, 10, 10, 0.8) 0%, transparent 100%);
+}
+
+.gradient-overlay-radial {
+  background: radial-gradient(circle at center top, rgba(151, 202, 69, 0.05) 0%, transparent 60%);
+}
+
+/* Text glow for headings */
+.text-glow-green {
+  text-shadow: 0 0 20px rgba(151, 202, 69, 0.4);
+}
+
+/* Subtle background noise/texture */
+.bg-noise {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hover-lift:hover,
+  .card-hover-glow:hover {
+    transform: none;
+  }
+
+  .animate-fade-in {
+    animation: none;
+  }
 }

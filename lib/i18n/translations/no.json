@@ -1,0 +1,295 @@
+{
+  "hero": {
+    "badge": "Offisiell Historisk Dokumentasjon",
+    "title": "Riddle Esports",
+    "subtitle": "Mohammed Barzinjes Historie",
+    "period": "Fra grunnleggelse i januar 2015 til NLC-mesterskap i mars 2023",
+    "visitButton": "Besøk Riddle.gg nå",
+    "motto": "FEAR THE UNKNOWN"
+  },
+  "founderMessage": {
+    "title": "En Melding fra Grunnleggeren",
+    "paragraph1": "Dette er den historiske dokumentasjonen av min tid som grunnlegger og leder av Riddle Esports. En reise som startet midt i januar 2015 og kulminerte med NLC-mesterskapet i mars 2023. Fra de første dagene med et lite norsk team til å bli NLC-mestere, representerer hver milepæl utallige timer med dedikasjon, strategisk arbeid og urokkelig forpliktelse til fremragenhet innen konkurransespilling.",
+    "paragraph2": "Hensikten med denne dokumentasjonen er å etablere en klar oversikt over arbeidet som ble gjort, innovasjonen og prestasjonene som ble bygget fra grunnen av. Dette er ikke bare en tidslinje, men en dokumentasjon av hvordan en idé og visjon ble transformert til en av Norges mest respekterte esportsorganisasjoner. Som grunnlegger og CEO stod jeg for majoriteten av dette arbeidet, støttet av dedikerte medarbeidere som Aleksander Bårtvedt og våre spillere.",
+    "paragraph3": "Riddle Esports eksisterer i dag under ny ledelse og drift, men alt dokumentert på denne siden, hver prestasjon, hvert mesterskap, hver milepæl, er resultat av det arbeidet og den dedikasjon som ble lagt ned i perioden 2015 til 2023, hvor jeg som grunnlegger hadde det overordnede ansvaret.",
+    "paragraph4": "La denne oversikten stå som dokumentasjon av hva som ble bygget, når det ble bygget, og hvordan det ble gjort. Dette er historien om Riddle Esports under min tid som grunnlegger.",
+    "signature": "— Mohammed Barzinje, Grunnlegger & CEO"
+  },
+  "origin": {
+    "title": "Begynnelsen",
+    "vision": {
+      "title": "Visjonen",
+      "content": "I 2015 var norsk esport i en tidlig fase. Mens internasjonale organisasjoner vokste, manglet Norge en dedikert organisasjon som kunne løfte lokale talenter til europeisk og internasjonal konkurranse. Mohammed Barzinje så denne glippen og hadde en klar visjon: å skape Norges ledende esportsorganisasjon som kunne promotere norsk og skandinavisk esport samtidig som den ble et respektert navn i den europeiske scenen."
+    },
+    "founding": {
+      "title": "Grunnleggelsen",
+      "content": "Riddle Esports ble offisielt grunnlagt 14. januar 2015 av Mohammed Barzinje. Med begrenset ressurser men ubegrenset ambisjon, startet organisasjonen med å bygge team i Hearthstone, Counter-Strike: Global Offensive og League of Legends. Den 21. januar 2019 ble organisasjonen formalisert som Riddle AS. De første som trodde på visjonen var spillerne selv—talentfulle nordmenn som ønsket å bevise seg på større scener."
+    },
+    "challenges": {
+      "title": "Tidlige Utfordringer",
+      "content": "De første årene var preget av utfordringer typiske for en oppstartorganisasjon: begrenset finansiering, konkurranse mot etablerte europeiske klubber, og arbeidet med å bygge infrastruktur og anerkjennelse. Hver kamp, hver turnering, og hver sponsoravtale måtte kjempes hardt for. Men disse utfordringene formet organisasjonens kultur—en kultur bygget på hardt arbeid, dedikasjon og aldri gi opp-mentaliteten."
+    },
+    "breakthrough": {
+      "title": "Første Gjennombrudd",
+      "content": "Det første store gjennombruddet kom 5. februar 2016, da Riddle etablerte sitt første offisielle League of Legends roster med Lurbakk, Rebelly, Dino, WannaB og zApo. Men det virkelige vendepunktet var våren 2017, da Riddle vant Telenorligaen Spring Playoffs—deres første store mesterskap. Dette var beviset på at Riddle Esports var her for å bli, og at norske spillere kunne konkurrere på høyeste nivå."
+    }
+  },
+  "keyPeople": {
+    "title": "Nøkkelpersoner",
+    "mohammed": {
+      "name": "Mohammed Barzinje",
+      "role": "Grunnlegger & CEO (2015-2023)",
+      "description": "Visjonær og grunnlegger av Riddle Esports. Fra den første dagen i januar 2015 hadde Mohammed en klar visjon om å bygge Norges ledende esportsorganisasjon. Med dedikasjon og strategisk tenkning transformerte han en idé til en av de mest respekterte esportsorganisasjonene i Norden. Under hans ledelse vant Riddle flere nasjonale mesterskap og kulminerte med NLC-mesterskapet i mars 2023."
+    },
+    "aleksander": {
+      "name": "Aleksander Bårtvedt",
+      "role": "League of Legends Manager → Director of Esports (2019-2023)",
+      "description": "Aleksander Bårtvedt ble en fundamental del av Riddle Esports suksess fra 2019 og fremover. Som League of Legends Manager og senere Director of Esports var han arkitekten bak mange av organisasjonens største prestasjoner. Hans ekspertise innen spillerscouting, rekruttering og spillerutvikling løftet Riddle til nye høyder.",
+      "responsibilities": {
+        "title": "Hovedansvar",
+        "items": [
+          "Spillerscouting og rekruttering",
+          "Spillerutvikling og teambygging",
+          "Forhandlinger og kontrakter",
+          "Strategisk esports-ledelse"
+        ]
+      },
+      "achievements": {
+        "title": "Prestasjoner under hans ledelse",
+        "items": [
+          "NLC Summer 2020 - 2. plass",
+          "European Masters 2020 kvalifisering",
+          "Telialigaen/GGLigaen mesterskap 2021",
+          "27-1 rekord over 3 sesonger",
+          "NLC Spring 2023 Champions"
+        ]
+      },
+      "quote": "\"Aleksanders dedikasjon til spillerutvikling og hans evne til å identifisere og rekruttere talent var avgjørende for Riddles dominans i norsk og nordisk League of Legends fra 2019 og fremover. Hans bidrag var fundamentalt for vår reise til NLC-mesterskapet.\""
+    }
+  },
+  "timeline": {
+    "title": "Tidslinje av Prestasjoner",
+    "events": {
+      "founding": {
+        "date": "Januar 2015",
+        "title": "Grunnleggelse av Riddle Esports",
+        "description": "Mohammed Barzinje grunnlegger Riddle Esports 14. januar 2015. Organisasjonen starter med team i Hearthstone, Counter-Strike: Global Offensive og League of Legends, med målet om å bli et ledende navn i norsk og europeisk esport."
+      },
+      "firstRoster": {
+        "date": "Februar 2016",
+        "title": "Første League of Legends Roster",
+        "description": "5. februar 2016 etablerer Riddle sitt første offisielle LoL roster: Lurbakk (Top), Rebelly (Jungle), Dino (Mid), WannaB (ADC) og zApo (Support). Dette laget legger fundamentet for Riddles fremtidige dominans i League of Legends."
+      },
+      "firstChampionship": {
+        "date": "Vår 2017",
+        "title": "Første Mesterskap: Telenorligaen Spring Playoffs",
+        "description": "Riddle vinner sitt første store mesterskap ved å ta Telenorligaen Spring Playoffs. Dette markerer organisasjonens gjennombrudd som en seriøs konkurrent i norsk League of Legends og beviser at visjonen fra 2015 var realiserbar."
+      },
+      "autumn2018": {
+        "date": "Høst 2018",
+        "title": "Telenorligaen Autumn Mester",
+        "description": "Riddle fortsetter sin dominans ved å vinne Telenorligaen Autumn med en imponerende 5-1-1 rekord. Organisasjonen etablerer seg som den ledende League of Legends-klubben i Norge."
+      },
+      "expansion2019": {
+        "date": "2019",
+        "title": "Ekspansjon til Flere Spill",
+        "description": "Riddle ekspanderer porteføljen med Apex Legends og PUBG team. I Telialigaen Autumn tar de 3. plass og tjener $870 i premiepenger, samtidig som de fortsetter å bygge merkevareverdien i nordisk esport."
+      },
+      "europeanMasters": {
+        "date": "Sommer 2020",
+        "title": "Europeisk Gjennombrudd: NLC 2. Plass",
+        "description": "Riddle tar 2. plass i NLC Summer 2020 med en sterk 7-3-0 rekord og kvalifiserer til European Masters for første gang. Dette markerer overgangen fra norsk dominans til europeisk konkurransedyktighet—bevis på at norske spillere kan konkurrere med de beste i Europa."
+      },
+      "telialigaen2021": {
+        "date": "Slutten av 2021",
+        "title": "Norgesmesterskap: Telialigaen Champion",
+        "description": "Riddle vinner Telialigaen og blir offisielt Norgesmestere i League of Legends. Dette er deres 3. Telialigaen-tittel. Laget avslutter sesongen med en imponerende 10-kampers seiersrekke og en samlet rekord på 27 seiere og kun 1 tap over 3 sesonger—en prestasjon uten sidestykke i norsk LoL-historie."
+      },
+      "rainbowSix": {
+        "date": "April 2022",
+        "title": "Ubisoft-Invitasjon: Rainbow Six Siege",
+        "description": "Riddle blir invitert som et av bare 10 team til Ubisofts nye Nordic og England liga for Rainbow Six Siege. Dette viser organisasjonens brede appell og respekt i flere esports-titler, ikke bare LoL."
+      },
+      "aimMerger": {
+        "date": "Januar 2023",
+        "title": "Fusjon med AIM Studios",
+        "description": "Riddle fusjonerer med AIM Studios for å styrke organisasjonens ressurser og rekkevidde. Mohammed Barzinje fortsetter som CEO og bygger et stjernelag for NLC Spring 2023 sesongen, med internasjonale talenter som Winter 7, FireRain og Banderas."
+      },
+      "nlcChampions": {
+        "date": "28. Mars 2023",
+        "title": "NLC Spring 2023 Champions - Kronen på Verket",
+        "description": "Riddle vinner NLC Division 1 Spring 2023 ($10,800 premiepott) ved å slå Verdant 3-0 i finalen. Laget topper tabellen og går ubeseiret—fortsetter rekkefølgen fra tidligere sesonger. Dette er Riddles største internasjonale prestasjon og kulminasjonen av 8 års arbeid. Organisasjonen beviser at de er beste laget i det nordiske-britiske regionen."
+      },
+      "transition": {
+        "date": "April 2023",
+        "title": "Overgang til Ny Ledelse - Avslutning på Toppen",
+        "description": "Bare uker etter å ha vunnet NLC Spring 2023, går Mohammed Barzinje av som leder for Riddle Esports. Organisasjonen trekker seg fra NLC på grunn av uenighet om fremtidige planer for økosystemet, og overfører til ny ledelse og drift. Mohammed Barzinje valgte å avslutte sin tid som grunnlegger og CEO med verdighet—på toppen som NLC-mestere—i stedet for å kompromisse på standardene som bygde organisasjonen. Alt dokumentert på denne siden representerer hans arbeid, visjon og prestasjoner fra 2015 til 2023."
+      }
+    }
+  },
+  "achievements": {
+    "title": "Store Prestasjoner",
+    "nationalTitles": {
+      "number": "5+",
+      "title": "Nasjonale Norske Titler",
+      "description": "Inkluderer Telenorligaen 2017 Spring, Telenorligaen 2018 Autumn, flere Telialigaen/GGLigaen titler, og NLC Spring 2023. Dominerte norsk League of Legends i over 6 år."
+    },
+    "record": {
+      "number": "27-1",
+      "title": "Historisk Rekord",
+      "description": "27 seiere og kun 1 tap over 3 påfølgende sesonger i norsk liga. Ubeseiret over to separate sesonger—en prestasjon som trolig aldri vil bli slått i norsk esportshistorie."
+    },
+    "prizeMoney": {
+      "number": "$48,904",
+      "title": "Total League of Legends Premiepenger",
+      "description": "Inkluderer NLC Spring 2023 ($10,800), NLC 2020 Summer, European Masters kvalifisering, og flere nasjonale mesterskap over 8 år."
+    },
+    "nlcRank": {
+      "number": "Top 4",
+      "title": "Northern League Championship",
+      "description": "Sikret Top 4 plassering i NLC—nordisk og britisk regions mest prestisjetunge liga. Nådde 17. plass i europeiske rangeringer i mai 2023."
+    },
+    "games": {
+      "number": "6+",
+      "title": "Spill Konkurrert I",
+      "description": "League of Legends, Counter-Strike: Global Offensive, Hearthstone, Apex Legends, PUBG, Rainbow Six Siege, og Super Smash Bros. Bred portefølje på tvers av flere titler."
+    },
+    "years": {
+      "number": "8 År",
+      "title": "Eksellent Historie (2015-2023)",
+      "description": "Fra grunnleggelse til NLC-mestere. Bygget en av Norges mest respekterte esportsorganisasjoner og avsluttet på absolutt topp. European Masters kvalifisering og internasjonal anerkjennelse."
+    }
+  },
+  "media": {
+    "title": "I Pressen",
+    "subtitle": "Mediedekning og artikler om Riddle Esports' prestasjoner gjennom årene.",
+    "articles": {
+      "nlcVictory": {
+        "source": "Gamer.no",
+        "date": "31. Mars 2023",
+        "title": "Riddle vinner Northern League of Legends Championship",
+        "excerpt": "Den norske esportsorganisasjonen sikret en dominant seier i NLC-finalen og slo Verdant 3-0. Seieren sikrer Riddle en plass i EMEA Masters.",
+        "readMore": "Les mer"
+      },
+      "teliaVictory": {
+        "source": "Gamer.no",
+        "date": "13. Mai 2023",
+        "title": "Riddle tar sin femte Telialigaen-tittel",
+        "excerpt": "Riddle sikret sin femte Telialigaen-tittel etter en dramatisk finale. Selv om de lå under 2-1 i serien, viste laget ro og teknisk overlegenhet.",
+        "readMore": "Les mer"
+      },
+      "danishTeam": {
+        "source": "Gamer.no",
+        "date": "21. Mai 2020",
+        "title": "Riddle signerer dansk topplag til NLC",
+        "excerpt": "Riddle har satt sammen en hel-dansk roster til NLC, inkludert veteran midlaner Chres \"Sencux\" Laursen som tidligere spilte for Misfits og Splyce.",
+        "readMore": "Les mer"
+      },
+      "nlcWithdrawal": {
+        "source": "Esports News UK",
+        "date": "19. April 2023",
+        "title": "Riddle Esports trekker seg fra NLC etter å ha vunnet Spring 2023",
+        "excerpt": "Den norske esportsorganisasjonen Riddle Esports forlot Northern League of Legends Championship bare uker etter å ha vunnet Spring 2023-sesongen, og flyttet til Norges Telialigaen med bekymringer om økosystemet.",
+        "readMore": "Les mer"
+      }
+    }
+  },
+  "teamHistory": {
+    "title": "Lagutvikling",
+    "earlyYears": {
+      "title": "League of Legends - Tidlige År",
+      "period": "2016 - 2018",
+      "topAchievement": "Telenorligaen Champions",
+      "keyPlayers": "Lurbakk (Top), Rebelly (Jungle), Dino (Mid), WannaB (ADC), zApo (Support). Første generasjon Riddle-spillere som la fundamentet for organisasjonens fremtidige suksess.",
+      "notableResults": {
+        "title": "Bemerkelsesverdige Resultater",
+        "items": [
+          "Telenorligaen Spring 2017 Playoffs - Champion",
+          "Telenorligaen Autumn 2018 - Champion (5-1-1 rekord)",
+          "Etablerte Riddle som ledende norsk LoL-organisasjon"
+        ]
+      }
+    },
+    "europeanExpansion": {
+      "title": "League of Legends - Europeisk Ekspansjon",
+      "period": "2019 - 2021",
+      "topAchievement": "European Masters Kvalifisering",
+      "keyPlayers": "Internasjonale og norske talenter som tok Riddle til europeisk nivå. Fokus på talent-utvikling og scouting av spillere som kunne konkurrere internasjonalt.",
+      "notableResults": {
+        "title": "Bemerkelsesverdige Resultater",
+        "items": [
+          "NLC Summer 2020 - 2. plass (7-3-0)",
+          "European Masters 2020 - Kvalifisert",
+          "Telialigaen 2021 - Norgesmesterskap",
+          "27-1 rekord over 3 sesonger"
+        ]
+      }
+    },
+    "championshipEra": {
+      "title": "League of Legends - Mesterskaps-Æraen",
+      "period": "2023 - NLC Champions",
+      "lastStatus": "NLC Spring 2023 Champions",
+      "lastRoster": "Toplane: Andreas \"Banderas\" Barril | Jungler: Kim \"Winter 7\" Yo-han | Midlaner: Choo \"FireRain\" Hwa-woo | ADC: Jona \"Reptile\" Fritz | Support: Batuhan \"kibah\" Gazier Kibar",
+      "lastResults": {
+        "title": "Siste Resultater",
+        "items": [
+          "NLC Division 1 Spring 2023 - Champions ($10,800)",
+          "3-0 seier over Verdant i finalen",
+          "Toppet tabellen - ubeseiret gjennom sesongen",
+          "17. plass i europeiske rangeringer (mai 2023)"
+        ]
+      }
+    },
+    "multiGame": {
+      "title": "Andre Spill & Divisjoner",
+      "period": "2015 - 2023",
+      "portfolio": "6+ Titler",
+      "gamesTitle": "Spill & Prestasjoner",
+      "games": [
+        {
+          "name": "Counter-Strike: Global Offensive",
+          "description": "En av de første titlene, konkurransedyktig norsk lag"
+        },
+        {
+          "name": "Hearthstone",
+          "description": "Total gevinst: $2,072"
+        },
+        {
+          "name": "Apex Legends",
+          "description": "2015-2019, europeisk/nordisk organisasjon"
+        },
+        {
+          "name": "PUBG",
+          "description": "Europeisk/nordisk team"
+        },
+        {
+          "name": "Rainbow Six Siege",
+          "description": "Invitert til Ubisofts Nordic & England liga (2022)"
+        },
+        {
+          "name": "Super Smash Bros",
+          "description": "Community-fokusert divisjon"
+        }
+      ]
+    }
+  },
+  "footer": {
+    "aboutTitle": "Om Denne Dokumentasjonen",
+    "aboutParagraph1": "Dette dokumentet fungerer som den offisielle historiske dokumentasjonen av Mohammed Barzinjes tid som grunnlegger og leder av Riddle Esports (14. januar 2015 - april 2023). Det har blitt opprettet for å etablere en klar, utvetydig oversikt over grunnleggelsen, utviklingen og alle prestasjoner oppnådd under hans ledelse. Riddle Esports eksisterer i dag under ny ledelse, men alt dokumentert her—hver prestasjon, hvert mesterskap, hver milepæl—er resultat av Mohammed Barzinjes arbeid, visjon og dedikasjon.",
+    "aboutParagraph2": "Denne dokumentasjonen eksisterer for å bevare sannheten om hva som ble bygget, hvem som bygde det, og for å sikre at ingen kan ta æren for Mohammed Barzinjes åtte år med arbeid og prestasjoner.",
+    "sponsors": "Sponsorer (2015-2023):",
+    "sponsorsList": "Omen by HP, Select",
+    "companyInfo": "Riddle AS - Grunnlagt 14. januar 2015 | Formalisert 21. januar 2019",
+    "founderInfo": "Grunnlegger & CEO (2015-2023): Mohammed Barzinje",
+    "officialDoc": "Offisiell Historisk Dokumentasjon av Mohammed Barzinjes Periode som Grunnlegger og Leder",
+    "disclaimer": "Riddle Esports eksisterer i dag under ny ledelse. Denne siden dokumenterer utelukkende Mohammed Barzinjes arbeid og prestasjoner.",
+    "historicalSite": "Historisk nettside:",
+    "historicalSiteUrl": "riddle.no"
+  },
+  "common": {
+    "topAchievement": "Topprestasjon",
+    "lastStatus": "Siste Status",
+    "keyPlayers": "Nøkkelspillere",
+    "portfolio": "Portefølje"
+  }
+}

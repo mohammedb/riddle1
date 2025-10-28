@@ -1,0 +1,33 @@
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+
+  <!-- Riddle Green Accent -->
+  <rect x="0" y="0" width="1200" height="8" fill="#97ca45"/>
+  <rect x="0" y="622" width="1200" height="8" fill="#97ca45"/>
+
+  <!-- Main Title -->
+  <text x="600" y="200" font-family="Arial, sans-serif" font-size="64" font-weight="bold" fill="#ffffff" text-anchor="middle">
+    RIDDLE ESPORTS
+  </text>
+
+  <!-- Subtitle -->
+  <text x="600" y="280" font-family="Arial, sans-serif" font-size="36" fill="#97ca45" text-anchor="middle">
+    Mohammed Barzinje's Story
+  </text>
+
+  <!-- Years -->
+  <text x="600" y="360" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#ffffff" text-anchor="middle">
+    2015 — 2023
+  </text>
+
+  <!-- Description -->
+  <text x="600" y="450" font-family="Arial, sans-serif" font-size="28" fill="#cccccc" text-anchor="middle">
+    Official Historical Documentation
+  </text>
+
+  <!-- Achievement -->
+  <text x="600" y="520" font-family="Arial, sans-serif" font-size="24" fill="#97ca45" text-anchor="middle">
+    NLC Champions 2023 • Norwegian Esports Legacy
+  </text>
+</svg>
